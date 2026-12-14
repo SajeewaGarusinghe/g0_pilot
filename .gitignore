@@ -11,6 +11,12 @@ logs/
 dev_cases.json
 __pycache__/
 
+# Case data under stage2/out: the captured span table and its converted copy are regenerated
+# by stage2/trackb/03-capture.sh and 04-convert-and-check.py. The summaries beside them
+# (trackb_check.json, the pod/node listings, collector.log) are tracked.
+stage2/out/*/capture/case/
+stage2/out/*/converted/
+
 # G0 results are committed for the record. The rules above (*.jsonl, dev_cases.json,
 # pilot_sealed/, logs/) are about the working copies at the repo root; the published
 # results under 09-results/g0/ are deliberately tracked.
